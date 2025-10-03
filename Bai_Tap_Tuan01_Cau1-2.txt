@@ -1,0 +1,15 @@
+Câu 1:
+Với định hướng theo đuổi lập trình game, sau khi học xong môn học Lập trình Di động (Android Studio/Kotlin), mong muốn và định hướng của tôi là:
+- Về Kỹ năng: Nắm vững kiến thức nền tảng về phát triển ứng dụng di động trên Android, đặc biệt là cách quản lý vòng đời hoạt động (Activity Lifecycle), thiết kế giao diện người dùng (UI/UX) linh hoạt, và cách tương tác với các thành phần hệ thống (như lưu trữ dữ liệu, mạng).
+- Áp dụng vào Game: Sử dụng Kotlin/Android để phát triển các game di động 2D cơ bản (ví dụ: game giải đố, game casual), hoặc tạo các ứng dụng đồng hành (companion apps) cho game (ví dụ: ứng dụng xem thống kê, quản lý tài khoản game) để hiểu rõ hơn về luồng phát triển game trên nền tảng di động.
+Câu 2:
+     Có, lập trình di động chắc chắn sẽ tiếp tục phát triển mạnh mẽ và trở thành một lĩnh vực không thể thiếu trong 10 năm tới.
+     Giải thích:
+- Sự Thâm nhập của Thiết bị (Ubiquitous Devices): Hiện tại và trong tương lai, điện thoại thông minh (smartphone) không chỉ là công cụ liên lạc mà còn là thiết bị chính để làm việc, giải trí, và quản lý cuộc sống. Số lượng người dùng smartphone toàn cầu vẫn đang tăng trưởng, đặc biệt ở các thị trường mới nổi.
+- Sự trỗi dậy của Nền tảng mới (New Platforms): Lập trình di động không chỉ dừng lại ở điện thoại. Nó đang mở rộng sang các thiết bị như:
++ Thiết bị đeo thông minh (Wearables): Đồng hồ, vòng tay sức khỏe.
++ Thiết bị IoT: Thiết bị nhà thông minh được điều khiển qua ứng dụng di động.
++ Thực tế ảo/Thực tế tăng cường (VR/AR): Các công nghệ này chủ yếu dựa vào sức mạnh xử lý của chip di động.
+- Công nghệ Tiên tiến trong ứng dụng: Các lĩnh vực như Trí tuệ Nhân tạo (AI), Machine Learning (ML) và Blockchain ngày càng được tích hợp trực tiếp vào ứng dụng di động để cung cấp trải nghiệm cá nhân hóa, bảo mật cao và hiệu suất tốt hơn.
+- Tăng trưởng của Game và Thương mại điện tử (E-commerce): Thị trường game di động tiếp tục là nguồn doanh thu khổng lồ. Đồng thời, mọi hoạt động kinh doanh, từ ngân hàng đến mua sắm, đều ưu tiên trải nghiệm trên ứng dụng di động hơn là website, thúc đẩy nhu cầu về lập trình viên di động chất lượng cao.
+
